@@ -91,11 +91,14 @@
 
 **How to Install**
 
-1.bench get-app https://github.com/efeone/frappe_meta_integration.git
-1.bench get-app 
-bench build --app frappe_meta_integration
-bench --site [your.site.name] install-app frappe_meta_integration
-bench --site [your.site.name] migrate
+1. bench new-site [your.sitename]
+2. bench get-app https://github.com/efeone/frappe_meta_integration.git
+3. bench get-app https://github.com/efeone/knock_knock.git
+4. bench build --app frappe_meta_integration
+5. bench build --app knock_knock
+5. bench --site [your.site.name] install-app frappe_meta_integration
+7. bench --site [your.site.name] install-app knock_knock
+8. bench --site [your.site.name] migrate
 
 
       
