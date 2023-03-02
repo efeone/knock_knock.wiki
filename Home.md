@@ -1,16 +1,20 @@
 ### **Knock Knock**
 
-**knock knock remind my Dockets**
-
+## **knock knock remind my Dockets**
+---
 **Main Features**
+
   1. Support Frappe version-13
   2. Remainder software to send emails and whats app notifications to alert scheduled user to their activies
   
  **Module**
+
   1. Knock Knock
   
   **Roles**
+
   1. Docket user 
+
       User who can access and comment on docket data and who will build todo for user are known as docket users
  
  **Doctype List**
